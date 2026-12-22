@@ -659,8 +659,8 @@ awalan
 #EXTINF:-1 tvg-logo="https://thumbor.prod.vidiocdn.com/-zrf9WS9MahpJWfAEhBkL6DCjRg=/1920x1080/filters:quality(70)/vidio-web-prod-film/uploads/film/image_landscape/13609/premier-league-2026-27-51cc21.jpg" group-title="EVENT 22/DESEMBER/2026", 03:00 WIB Chelsea vs Aston Villa
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleCoreMedia/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-http://193.47.62.59/hls/SJJJJ.m3u8
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558673_gqzm.m3u8?auth_key=1797885819-0-0-8d48cd0ac59a69e1c2d36b9592b932f3&token=495dfb93ce059f12&device=4&platform=rrty
+#http://193.47.62.59/hls/SJJJJ.m3u8
+#https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558673_gqzm.m3u8?auth_key=1797885819-0-0-8d48cd0ac59a69e1c2d36b9592b932f3&token=495dfb93ce059f12&device=4&platform=rrty
 
 
 #EXTINF:-1 tvg-logo="https://thumbor.prod.vidiocdn.com/-zrf9WS9MahpJWfAEhBkL6DCjRg=/1920x1080/filters:quality(70)/vidio-web-prod-film/uploads/film/image_landscape/13609/premier-league-2026-27-51cc21.jpg" group-title="EVENT 3/DESEMBER/2026", 03:15 WIB Brentford vs Arsenal
