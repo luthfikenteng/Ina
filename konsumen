@@ -329,13 +329,16 @@ awalan
 #KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
 #https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://thumbor.prod.vidiocdn.com/-zrf9WS9MahpJWfAEhBkL6DCjRg=/1920x1080/filters:quality(70)/vidio-web-prod-film/uploads/film/image_landscape/13609/premier-league-2026-27-51cc21.jpg" group-title="EVENT 20/DESEMBER/2026", 23:30 WIB Arsenal vs Manchester United
+
+
+#EXTINF:-1 tvg-logo="https://thumbor.prod.vidiocdn.com/-zrf9WS9MahpJWfAEhBkL6DCjRg=/1920x1080/filters:quality(70)/vidio-web-prod-film/uploads/film/image_landscape/13609/premier-league-2026-27-51cc21.jpg" group-title="EVENT 27/DESEMBER/2026", 23:30 WIB Manchester United vs Nottingham Forest
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleCoreMedia/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#http://193.47.62.41/hls/UCCCax.m3u8
-#https://pullal-ibo.njyg56.com/live/sd-6MwdqQiHJebZNoDixn.m3u8?auth_key=1798129516-0-0-963c9e0ea963f833fb6800ca01864fa9
-#https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558657_gqzm.m3u8?auth_key=1797787727-0-0-213efc4329c11ad8d6d2d8a609b1a8eb&token=6f2d8cfde01ba670&device=4&platform=rrty
-#https://play.78n6ae.com/live/5705140.m3u8
+http://193.47.62.41/hls/UCCCax.m3u8
+https://udn-streamer1.cdn.3bbtv.com:8443/3bb/live/29/29.mpd
+
+
+
 
 
 #EXTINF:-1 tvg-logo="https://thumbor.prod.vidiocdn.com/-zrf9WS9MahpJWfAEhBkL6DCjRg=/1920x1080/filters:quality(70)/vidio-web-prod-film/uploads/film/image_landscape/13609/premier-league-2026-27-51cc21.jpg" group-title="EVENT 29/NOVEMBER/2026", 23:30 WIB Liverpool vs Manchester United
@@ -868,11 +871,12 @@ http://tvratu.my.id/nissa/index.mpd?id=204&type=dash
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/MkVjq2ZN/INDOSIAR.png" group-title="NASIONAL", INDOSIAR
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://vision.mikrofast.web.id/license?id=9
+#KODIPROP:inputstream.adaptive.license_key=https://bandeltv.xyz/sc1980/2025/Kvision/Lama/drm.php?id=9
 #EXTVLCOPT:http-referrer=https://www.visionplus.id/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; SM-G9980) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 #https://d2tjypxxy769fn.cloudfront.net/out/v1/e930be336fed49e6b26a7554e113f7a4/index.mpd
 #https://dsgtq5sngxkde.cloudfront.net/indosiar/index.m3u8
+https://d2fju9wjtramfs.cloudfront.net/live/str0/indosiar/dash/indosiar.mpd
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/MkVjq2ZN/INDOSIAR.png" group-title="NASIONAL", INDOSIAR HD
 #EXTVLCOPT:http-user-agent=VidioPlayer/6.41.11
@@ -4404,6 +4408,12 @@ https://pulse1.sanseny001.shop/puk4/usergendx3j2x4tqrnd.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
 #EXTVLCOPT:http-referrer=https://pulse1.sanseny001.shop/000/
 https://pulse1.sanseny001.shop/puk5/usergen0grnd8l2y6gw.m3u8
+
+
+
+#EXTINF:-1 group-title="SPORTS" tvg-logo="grH1Mdbx_O7WDH37Q3Nea4nGMi8rA-LdYirnTvzDFw&s",MONOMAX
+https://udn-streamer1.cdn.3bbtv.com:8443/3bb/live/29/29.mpd
+
 
 
 =======================================
